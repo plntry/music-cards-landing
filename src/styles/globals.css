@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  
+  /* Text tokens */
+  --text-50: #fafafa;
+  --text-100: #f4f4f5;
+  --text-200: #e4e4e7;
+  --text-300: #d4d4d8;
+  --text-400: #a1a1aa;
+  --text-500: #71717a;
+  --text-600: #52525b;
+  --text-700: #3f3f46;
+  --text-800: #27272a;
+  --text-900: #18181b;
+  --text-950: #09090b;
+  
+  /* Background tokens */
+  --background-50: #fafafa;
+  --background-100: #f4f4f5;
+  --background-200: #e4e4e7;
+  --background-300: #d4d4d8;
+  --background-400: #a1a1aa;
+  --background-500: #71717a;
+  --background-600: #52525b;
+  --background-700: #3f3f46;
+  --background-800: #27272a;
+  --background-900: #18181b;
+  --background-950: #09090b;
+  
+  /* Primary tokens */
+  --primary-50: #f8fafc;
+  --primary-100: #f1f5f9;
+  --primary-200: #e2e8f0;
+  --primary-300: #cbd5e1;
+  --primary-400: #94a3b8;
+  --primary-500: #64748b;
+  --primary-600: #475569;
+  --primary-700: #334155;
+  --primary-800: #1e293b;
+  --primary-900: #0f172a;
+  --primary-950: #020617;
+  
+  /* Secondary tokens */
+  --secondary-50: #fdf4ff;
+  --secondary-100: #fae8ff;
+  --secondary-200: #f5d0fe;
+  --secondary-300: #f0abfc;
+  --secondary-400: #e879f9;
+  --secondary-500: #d946ef;
+  --secondary-600: #c026d3;
+  --secondary-700: #a21caf;
+  --secondary-800: #86198f;
+  --secondary-900: #701a75;
+  --secondary-950: #4a044e;
+  
+  /* Accent tokens */
+  --accent-50: #fef3c7;
+  --accent-100: #fde68a;
+  --accent-200: #fcd34d;
+  --accent-300: #fbbf24;
+  --accent-400: #f59e0b;
+  --accent-500: #d97706;
+  --accent-600: #b45309;
+  --accent-700: #92400e;
+  --accent-800: #78350f;
+  --accent-900: #451a03;
+  --accent-950: #1c0701;
+
+  --background: var(--background-50);
+  --foreground: var(--text-950);
+  --card: var(--background-50);
+  --card-foreground: var(--text-950);
+  --popover: var(--background-50);
+  --popover-foreground: var(--text-950);
+  --primary: var(--primary-950);
+  --primary-foreground: var(--text-50);
+  --secondary: var(--secondary-100);
+  --secondary-foreground: var(--text-950);
+  --muted: var(--background-200);
+  --muted-foreground: var(--text-600);
+  --accent: var(--accent-200);
+  --accent-foreground: var(--text-950);
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: var(--background-300);
+  --input: transparent;
+  --input-background: var(--background-100);
+  --switch-background: var(--background-400);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: var(--primary-500);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 1.5rem;
+  --sidebar: var(--background-50);
+  --sidebar-foreground: var(--text-950);
+  --sidebar-primary: var(--primary-950);
+  --sidebar-primary-foreground: var(--text-50);
+  --sidebar-accent: var(--background-100);
+  --sidebar-accent-foreground: var(--text-800);
+  --sidebar-border: var(--background-300);
+  --sidebar-ring: var(--primary-500);
+}
+
+.dark {
+  --background: var(--background-950);
+  --foreground: var(--text-50);
+  --card: var(--background-900);
+  --card-foreground: var(--text-50);
+  --popover: var(--background-900);
+  --popover-foreground: var(--text-50);
+  --primary: var(--primary-200);
+  --primary-foreground: var(--text-950);
+  --secondary: var(--secondary-800);
+  --secondary-foreground: var(--text-50);
+  --muted: var(--background-800);
+  --muted-foreground: var(--text-400);
+  --accent: var(--accent-600);
+  --accent-foreground: var(--text-50);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: var(--background-800);
+  --input: var(--background-800);
+  --ring: var(--primary-400);
+  --sidebar: var(--background-900);
+  --sidebar-foreground: var(--text-50);
+  --sidebar-primary: var(--primary-300);
+  --sidebar-primary-foreground: var(--text-950);
+  --sidebar-accent: var(--background-800);
+  --sidebar-accent-foreground: var(--text-50);
+  --sidebar-border: var(--background-800);
+  --sidebar-ring: var(--primary-400);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Overpass', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
